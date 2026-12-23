@@ -1,0 +1,19 @@
+{
+  "name": "simmer",
+  "displayName": "Simmer",
+  "version": "1.0.0",
+  "description": "Search, show, save, change, organize and import recipes in your private Simmer cookbook.",
+  "author": {
+    "name": "Simmer",
+    "email": "hello@simmerchef.app",
+    "url": "https://simmerchef.app/connect"
+  },
+  "homepage": "https://simmerchef.app/connect",
+  "license": "MIT",
+  "keywords": ["recipes", "cooking", "cookbook"],
+  "icon": "./assets/icon.png",
+  "documentationUrl": "https://simmerchef.app/connect",
+  "supportUrl": "https://simmerchef.app/connect#support",
+  "privacyPolicyUrl": "https://simmerchef.app/privacy",
+  "termsOfServiceUrl": "https://simmerchef.app/terms"
+}

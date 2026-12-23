@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "simmer": {
+      "type": "http",
+      "url": "https://simmerchef.app/api/mcp"
+    }
+  }
+}
