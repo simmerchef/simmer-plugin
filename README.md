@@ -6,7 +6,7 @@ Use your private [Simmer](https://simmerchef.app/connect) cookbook from Claude. 
 
 ## Before you start
 
-You need an approved Simmer account. Sign in at [simmerchef.app](https://simmerchef.app) first. New accounts are approved by hand, so there can be a wait, and the tools don't work until then.
+Sign in at [simmerchef.app](https://simmerchef.app) to create your account.
 
 ## Connect
 
